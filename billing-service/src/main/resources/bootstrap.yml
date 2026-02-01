@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: billing-service
+  cloud:
+    config:
+      enabled: false
+      uri: ${CONFIG_URI:http://localhost:8888}
+      fail-fast: false

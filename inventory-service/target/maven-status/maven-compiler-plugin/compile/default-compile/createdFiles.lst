@@ -1,0 +1,5 @@
+net/youssfi/inventoryservice/config/DataInitializer.class
+net/youssfi/inventoryservice/entities/Product$ProductBuilder.class
+net/youssfi/inventoryservice/entities/Product.class
+net/youssfi/inventoryservice/InventoryServiceApplication.class
+net/youssfi/inventoryservice/repositories/ProductRepository.class

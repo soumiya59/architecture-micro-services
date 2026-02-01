@@ -1,0 +1,9 @@
+/home/somaya/youssfi/tp2/billing-service/src/main/java/net/youssfi/billingservice/BillingServiceApplication.java
+/home/somaya/youssfi/tp2/billing-service/src/main/java/net/youssfi/billingservice/clients/CustomerRestClient.java
+/home/somaya/youssfi/tp2/billing-service/src/main/java/net/youssfi/billingservice/clients/ProductRestClient.java
+/home/somaya/youssfi/tp2/billing-service/src/main/java/net/youssfi/billingservice/entities/Invoice.java
+/home/somaya/youssfi/tp2/billing-service/src/main/java/net/youssfi/billingservice/entities/InvoiceItem.java
+/home/somaya/youssfi/tp2/billing-service/src/main/java/net/youssfi/billingservice/model/Customer.java
+/home/somaya/youssfi/tp2/billing-service/src/main/java/net/youssfi/billingservice/model/Product.java
+/home/somaya/youssfi/tp2/billing-service/src/main/java/net/youssfi/billingservice/repositories/InvoiceRepository.java
+/home/somaya/youssfi/tp2/billing-service/src/main/java/net/youssfi/billingservice/web/InvoiceRestController.java

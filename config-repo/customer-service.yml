@@ -1,0 +1,10 @@
+# Configuration spécifique au customer-service
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:customerdb
+  jpa:
+    hibernate:
+      ddl-auto: create-drop

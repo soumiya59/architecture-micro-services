@@ -1,0 +1,22 @@
+.nav {
+  display: flex;
+  gap: 1rem;
+  padding: 1rem;
+  background: #1a1a2e;
+  margin-bottom: 1rem;
+}
+.nav a {
+  color: #eee;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+}
+.nav a:hover, .nav a.active {
+  background: #16213e;
+  color: #e94560;
+}
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}

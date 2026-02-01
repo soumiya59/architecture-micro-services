@@ -1,0 +1,8 @@
+net/youssfi/chatbotservice/web/ChatController$ChatRequest.class
+net/youssfi/chatbotservice/ChatbotServiceApplication.class
+net/youssfi/chatbotservice/rag/RagService$RagResponse.class
+net/youssfi/chatbotservice/rag/RagService.class
+net/youssfi/chatbotservice/web/ChatController.class
+net/youssfi/chatbotservice/rag/Document$DocumentBuilder.class
+net/youssfi/chatbotservice/rag/KnowledgeBase.class
+net/youssfi/chatbotservice/rag/Document.class

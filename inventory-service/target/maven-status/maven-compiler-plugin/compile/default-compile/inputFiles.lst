@@ -1,0 +1,4 @@
+/home/somaya/youssfi/tp2/inventory-service/src/main/java/net/youssfi/inventoryservice/InventoryServiceApplication.java
+/home/somaya/youssfi/tp2/inventory-service/src/main/java/net/youssfi/inventoryservice/config/DataInitializer.java
+/home/somaya/youssfi/tp2/inventory-service/src/main/java/net/youssfi/inventoryservice/entities/Product.java
+/home/somaya/youssfi/tp2/inventory-service/src/main/java/net/youssfi/inventoryservice/repositories/ProductRepository.java

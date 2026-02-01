@@ -1,0 +1,5 @@
+net/youssfi/customerservice/config/DataInitializer.class
+net/youssfi/customerservice/entities/Customer$CustomerBuilder.class
+net/youssfi/customerservice/CustomerServiceApplication.class
+net/youssfi/customerservice/repositories/CustomerRepository.class
+net/youssfi/customerservice/entities/Customer.class

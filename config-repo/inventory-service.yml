@@ -1,0 +1,10 @@
+# Configuration spécifique à l'inventory-service
+server:
+  port: 8082
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:inventorydb
+  jpa:
+    hibernate:
+      ddl-auto: create-drop

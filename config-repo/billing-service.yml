@@ -1,0 +1,10 @@
+# Configuration spécifique au billing-service
+server:
+  port: 8083
+
+spring:
+  datasource:
+    url: jdbc:h2:mem:billingdb
+  jpa:
+    hibernate:
+      ddl-auto: create-drop

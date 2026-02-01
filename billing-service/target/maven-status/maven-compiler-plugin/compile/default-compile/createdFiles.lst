@@ -1,0 +1,15 @@
+net/youssfi/billingservice/web/InvoiceRequest.class
+net/youssfi/billingservice/model/Product$ProductBuilder.class
+net/youssfi/billingservice/model/Customer.class
+net/youssfi/billingservice/entities/InvoiceItem$InvoiceItemBuilder.class
+net/youssfi/billingservice/BillingServiceApplication.class
+net/youssfi/billingservice/model/Product.class
+net/youssfi/billingservice/repositories/InvoiceRepository.class
+net/youssfi/billingservice/clients/ProductRestClient.class
+net/youssfi/billingservice/web/InvoiceItemRequest.class
+net/youssfi/billingservice/clients/CustomerRestClient.class
+net/youssfi/billingservice/entities/Invoice$InvoiceBuilder.class
+net/youssfi/billingservice/entities/InvoiceItem.class
+net/youssfi/billingservice/model/Customer$CustomerBuilder.class
+net/youssfi/billingservice/entities/Invoice.class
+net/youssfi/billingservice/web/InvoiceRestController.class

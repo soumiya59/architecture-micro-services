@@ -1,0 +1,61 @@
+spring:
+  config:
+    import: "optional:configserver:"
+  application:
+    name: gateway-service
+  cloud:
+    config:
+      enabled: false
+    gateway:
+      globalcors:
+        add-to-simple-url-handler-mapping: true
+        cors-configurations:
+          "[/**]":
+            allowedOrigins: "http://localhost:4200"
+            allowedMethods: "*"
+            allowedHeaders: "*"
+            allowCredentials: true
+      # Configuration statique des routes (Partie 1 - routage statique)
+      routes:
+        - id: customer-service-static
+          uri: http://localhost:8081
+          predicates:
+            - Path=/api/customers/**,/customers/**
+
+        - id: inventory-service-static
+          uri: http://localhost:8082
+          predicates:
+            - Path=/api/products/**,/products/**
+
+        - id: billing-service-static
+          uri: http://localhost:8083
+          predicates:
+            - Path=/api/bills/**,/bills/**
+
+        - id: chatbot-service-static
+          uri: http://localhost:8084
+          predicates:
+            - Path=/api/chat/**,/chat/**
+
+      # Configuration dynamique via Eureka (Partie 2 - routage dynamique)
+      # Les routes dynamiques sont définies dans discoveryLocator
+      discovery:
+        locator:
+          enabled: true
+          lower-case-service-id: true
+
+server:
+  port: 8080
+
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_URI:http://localhost:8761/eureka}
+  instance:
+    prefer-ip-address: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"

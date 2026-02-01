@@ -1,0 +1,5 @@
+/home/somaya/youssfi/tp2/chatbot-service/src/main/java/net/youssfi/chatbotservice/ChatbotServiceApplication.java
+/home/somaya/youssfi/tp2/chatbot-service/src/main/java/net/youssfi/chatbotservice/rag/Document.java
+/home/somaya/youssfi/tp2/chatbot-service/src/main/java/net/youssfi/chatbotservice/rag/KnowledgeBase.java
+/home/somaya/youssfi/tp2/chatbot-service/src/main/java/net/youssfi/chatbotservice/rag/RagService.java
+/home/somaya/youssfi/tp2/chatbot-service/src/main/java/net/youssfi/chatbotservice/web/ChatController.java
